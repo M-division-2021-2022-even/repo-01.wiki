@@ -26,3 +26,6 @@
 ## Establishing Means - Morphological Chart
 ![Screenshot (70)](https://user-images.githubusercontent.com/105095724/170887178-50a1d672-0b8d-4631-8a2c-242437584908.png)
  ![Screenshot (71)](https://user-images.githubusercontent.com/105095724/170887181-836a92cf-e93e-4343-b63f-60b10c349e56.png)
+
+
+# Concept Generation 
