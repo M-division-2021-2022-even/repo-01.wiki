@@ -29,3 +29,14 @@
 
 
 # Concept Generation 
+### Concept 1
+![photo_2022-05-30_01-15-16](https://user-images.githubusercontent.com/105095724/170888880-584268a0-a339-451d-a045-c218af012aaf.jpg)
+![photo_2022-05-30_01-15-28](https://user-images.githubusercontent.com/105095724/170888920-6893bf1c-7d2b-4229-b964-f7de630e7cb2.jpg)
+
+### concept 2
+![photo_2022-05-30_01-15-35](https://user-images.githubusercontent.com/105095724/170888953-b135824b-ade9-4609-b2c3-2223501fa2d2.jpg)
+
+### concept 3
+
+
+
