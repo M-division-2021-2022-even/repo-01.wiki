@@ -1,0 +1,28 @@
+
+## 2.1 Establishing Functions
+| sl.no | Function |
+|-------|------------|
+| 1. | Store Pens |
+| 2. | Display Pens  |
+| 3. | Detect The Coin  |
+| 4. | Display THE Available Option Of Pens  |
+| 5. |  Detect The Option Chosen  |
+| 6. | Go To the Compartment |
+| 7. |  Dispense The Pens  |
+
+## 2.2 Function Tree
+![Screenshot (67)](https://user-images.githubusercontent.com/105095724/170887233-28dff768-a309-4b46-b2d5-f7ab217656b7.png)
+
+
+
+## 2.3 Sub Systems Identified
+###  1.Coin Handling
+
+###  2.Pen Handling
+
+###  3.Indication
+
+
+## Establishing Means - Morphological Chart
+![Screenshot (70)](https://user-images.githubusercontent.com/105095724/170887178-50a1d672-0b8d-4631-8a2c-242437584908.png)
+ ![Screenshot (71)](https://user-images.githubusercontent.com/105095724/170887181-836a92cf-e93e-4343-b63f-60b10c349e56.png)
