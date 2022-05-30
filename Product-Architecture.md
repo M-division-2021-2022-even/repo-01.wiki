@@ -20,8 +20,8 @@
 
 |user input| subsystem 2 | subsystem 3 |
 |-------|------------|---------|
-| energy interaction|yes   |     |
-|data interaction|     |     |
+| energy interaction|   |     |
+|data interaction|  Yes   |     |
 |material interaction|     |    |
 
 # interaction with pen handling(subsystem 2)
