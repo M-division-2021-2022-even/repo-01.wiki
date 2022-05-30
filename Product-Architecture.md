@@ -1,6 +1,8 @@
 # Product Architecture
 
 * ## function clustering
+![Screenshot (72)](https://user-images.githubusercontent.com/105095724/170944859-d50e894a-ef49-4a0b-8fc7-c3ece0e6f44c.png)
+
 
 ### * identified subsystem
 
@@ -20,8 +22,8 @@
 
 |user input| subsystem 2 | subsystem 3 |
 |-------|------------|---------|
-| energy interaction|   |     |
-|data interaction|  Yes   |     |
+| energy interaction|yes   |     |
+|data interaction|     |     |
 |material interaction|     |    |
 
 # interaction with pen handling(subsystem 2)
