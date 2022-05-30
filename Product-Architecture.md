@@ -20,7 +20,7 @@
 
 |user input| subsystem 2 | subsystem 3 |
 |-------|------------|---------|
-| energy interaction|     |     |
+| energy interaction|yes   |     |
 |data interaction|     |     |
 |material interaction|     |    |
 
