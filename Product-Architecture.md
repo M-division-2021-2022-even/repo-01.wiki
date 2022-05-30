@@ -5,8 +5,8 @@
 ### * identified subsystem
 
 1. coin handling
-2. Storing
-3. dispensing
+2. pen handling
+3. indication
 
 ## interaction details
 
@@ -16,7 +16,7 @@
 | 1.|data interaction|     |
 | 1.|material interaction|     |
 
-# interaction with storing(subsystem 2)
+# interaction with coin handling(subsystem 1)
 
 |user input| subsystem 2 | subsystem 3 |
 |-------|------------|---------|
@@ -24,7 +24,7 @@
 |data interaction|     |     |
 |material interaction|     |    |
 
-# interaction with dispensing(subsystem 3)
+# interaction with pen handling(subsystem 2)
 
 |user input| subsystem 1 | subsystem 3 |
 |-------|------------|---------|
@@ -32,7 +32,7 @@
 |data interaction|     |     |
 |material interaction|     |    |
 
-# interaction with coin handling
+# interaction with dispensing
 
 |user input| subsystem 2 | subsystem 1 |
 |-------|------------|---------|
