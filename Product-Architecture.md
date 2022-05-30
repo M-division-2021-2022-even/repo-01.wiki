@@ -22,8 +22,8 @@
 
 |user input| subsystem 2 | subsystem 3 |
 |-------|------------|---------|
-| energy interaction|yes   |     |
-|data interaction|     |     |
+| energy interaction|   |     |
+|data interaction|  Yes   |  Yes   |
 |material interaction|     |    |
 
 # interaction with pen handling(subsystem 2)
@@ -31,13 +31,13 @@
 |user input| subsystem 1 | subsystem 3 |
 |-------|------------|---------|
 | energy interaction|     |     |
-|data interaction|     |     |
+|data interaction| Yes    |  Yes   |
 |material interaction|     |    |
 
 # interaction with dispensing
 
 |user input| subsystem 2 | subsystem 1 |
 |-------|------------|---------|
-| energy interaction|     |     |
-|data interaction|     |     |
+| energy interaction|  Yes   |     |
+|data interaction|     |  Yes   |
 |material interaction|     |    |
