@@ -11,8 +11,7 @@
 | 7. |  Dispense The Pens  |
 
 ## 2.2 Function Tree
-![Screenshot (67)](https://user-images.githubusercontent.com/105095724/170887233-28dff768-a309-4b46-b2d5-f7ab217656b7.png)
-
+![Screenshot (73)](https://user-images.githubusercontent.com/105095724/170974596-4e3d8cab-3baf-4b5e-881a-8516d107680d.png)
 
 
 ## 2.3 Sub Systems Identified
