@@ -14,30 +14,30 @@
 
 |sl no.| interaction | detail |
 |-------|------------|---------|
-| 1.|energy interaction|     |
-| 1.|data interaction|     |
-| 1.|material interaction|     |
+| 1.|spatial interaction|  spatial means contact of one subsystem with another   |
+| 1.|data interaction|Signals such as beep and light are given after dispensing.     |
+| 1.|material interaction| There is no change of matter in between the subsystems    |
 
 # interaction with coin handling(subsystem 1)
 
 |user input| subsystem 2 | subsystem 3 |
 |-------|------------|---------|
-| energy interaction|   |     |
+|spatial interaction|Yes   | Yes    |
 |data interaction|  Yes   |  Yes   |
-|material interaction|     |    |
+|material interaction|  Yes   | No   |
 
 # interaction with pen handling(subsystem 2)
 
 |user input| subsystem 1 | subsystem 3 |
 |-------|------------|---------|
-| energy interaction|     |     |
+|spatial interaction|Yes     | Yes    |
 |data interaction| Yes    |  Yes   |
-|material interaction|     |    |
+|material interaction| Yes    |No    |
 
 # interaction with dispensing
 
 |user input| subsystem 2 | subsystem 1 |
 |-------|------------|---------|
-| energy interaction|  Yes   |     |
-|data interaction|     |  Yes   |
-|material interaction|     |    |
+|spatial interaction|  Yes   | Yes    |
+|data interaction| Yes    |  Yes   |
+|material interaction| No    |No    |
